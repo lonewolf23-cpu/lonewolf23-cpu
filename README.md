@@ -41,10 +41,12 @@
 <p align="center">
 
 <img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=lonewolf23-cpu&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
+src="https://github-stats-extended.vercel.app/api?username=lonewolf23-cpu&show_icons=true&theme=tokyonight&cache_seconds=1800"
+alt="GitHub Stats"/>
 
 <img height="180em"
-src="https://github-readme-streak-stats.herokuapp.com?user=lonewolf23-cpu&theme=tokyonight"/>
+src="https://streak-stats.demolab.com/?user=lonewolf23-cpu&theme=tokyonight"
+alt="GitHub Streak"/>
 
 </p>
 
@@ -55,7 +57,8 @@ src="https://github-readme-streak-stats.herokuapp.com?user=lonewolf23-cpu&theme=
 <p align="center">
 
 <img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=lonewolf23-cpu&layout=compact&theme=tokyonight&cache_seconds=1800"/>
+src="https://github-stats-extended.vercel.app/api/top-langs/?username=lonewolf23-cpu&layout=compact&theme=tokyonight&cache_seconds=1800"
+alt="Top Languages"/>
 
 </p>
 
@@ -65,16 +68,8 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=lonewolf23-c
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.workers.dev/graph?username=lonewolf23-cpu&theme=tokyo-night"/>
-
-</p>
----
-
-# 📉 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.workers.dev/graph?username=lonewolf23-cpu&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.workers.dev/graph?username=lonewolf23-cpu&theme=tokyo-night"
+alt="Contribution Graph"/>
 
 </p>
 
@@ -99,8 +94,6 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=lonewolf23-c
 
 ## 🐍 Contribution Snake Animation
 ![snake gif](https://github.com/lonewolf23-cpu/lonewolf23-cpu/blob/output/github-contribution-grid-snake.svg)
-
----
 
 ---
 
@@ -129,4 +122,3 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=lonewolf23-c
 <img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail"/>
 </a>
 </p>
-
